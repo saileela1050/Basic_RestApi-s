@@ -2,7 +2,9 @@ Practical Project: Employee Management REST API
 What we implemented
 
 1	Create Spring Boot project and configure dependencies
+
 2	Configure MySQL using application.properties
+
 3	Create Employee Entity
 4	Create Employee Repository
 5	Create DTOs (Request and Response)
